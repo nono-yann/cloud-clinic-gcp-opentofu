@@ -1,0 +1,8 @@
+# Valeurs personnelles (ID de projet, digest) : on publie des exemples à la place
+tp-vars.sh
+infra/terraform.tfvars
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,5 @@
+# Copier en terraform.tfvars et remplacer les valeurs
+project_id   = "VOTRE_PROJECT_ID"
+region       = "europe-west1"
+service_name = "cloud-clinic-iac"
+image_uri    = "europe-west1-docker.pkg.dev/VOTRE_PROJECT_ID/cloud-clinic/cloud-clinic@sha256:VOTRE_DIGEST"
